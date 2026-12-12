@@ -7,28 +7,13 @@ output:
 ---
 
 
-## R tutorials
+## Course sites
 
+Lecture notes, labs, data and syllabi of my current courses, freely
+available:
 
-Here are some PDF slides I used for R presentations.
-
-- [Introduction to R ](R_tut/R_intro.pdf)
-- [Multiple regression with R ](R_tut/R_ols.pdf)
-- [Regression with pooled cross sections](R_tut/R_pooled.pdf)
-- [Regression with panel data](R_tut/R_panel.pdf)
-- [Seasonal adjustment and forecasting](R_tut/R_ts.pdf)
-- [Data manipulation with dplyr/tidyverse](R_tut/R_reshape.pdf)
-- [R graphics](R_tut/R_graphs.pdf)
-
-
-Please see also the list of documents that are freely available on the R website:  
-
-https://www.r-project.org/other-docs.html
-
-## Python tutorials
-
-
-[UNDER CONSTRUCTION: To be added later]
+- [VM 529 - Applied Regression Analysis for Data Science](https://obakis.github.io/vm529/) (Python), Galatasaray University, 2026-2027.
+- [RI203 - Statistical Methods in Social Sciences](https://obakis.github.io/stat4solsci/) (R), Galatasaray University, 2026-2027.
 
 
 
