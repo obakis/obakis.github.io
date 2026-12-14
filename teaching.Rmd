@@ -20,15 +20,19 @@ available:
 
 ## Graduate classes
 
+- Applied Regression Analysis for Data Science, Galatasaray University, 2027 (scheduled)
 - Optimization Techniques, Galatasaray University, 2026.
 - Econometrics II, Galatasaray University, 2026.
-- Econometrics I, Bahcesehir University, 2023.
+- Econometrics I, Galatasaray University, 2026.
 - Macroeconomic Theory, Bahcesehir University, 2017-2018.
 - Macroeconomics I, Galatasaray University, 2011-2014.
 - Macroeconomics II, Galatasaray University, 2010-2014.
 
 ## Undergraduate classes
 
+- Data Science with Python,  Galatasaray University, 2027 (scheduled)
+- Numerical Methods and Analysis,  Galatasaray University, 2027 (scheduled)
+- Statistical Methods in Social Sciences, Galatasaray University, 2026.
 - Data Science with R, Bahcesehir University, 2022-2024
 - Machine Learning with R, Bahcesehir University, 2023-2025
 - Econometrics I, Bahcesehir University, 2017-2021.
