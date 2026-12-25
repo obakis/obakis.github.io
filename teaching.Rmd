@@ -13,9 +13,15 @@ Lecture notes, labs, data and syllabi of my current courses, freely
 available:
 
 - [ECON152 - Data Science with Python](https://obakis.github.io/econ152/) (Python), Galatasaray University, 2026-2027.
+
 - [ECON254 - Numerical Methods and Analysis](https://obakis.github.io/econ254/) (Python), Galatasaray University, 2026-2027.
 
+- [ECK561 - Ekonometri I](https://obakis.github.io/eck561/) (R), Galatasaray University, 2026-2027.
+
+- [ECK562 - Ekonometri II](https://obakis.github.io/eck562/) (R), Galatasaray University, 2026-2027.
+
 - [VM529 - Applied Regression Analysis for Data Science](https://obakis.github.io/vm529/) (Python), Galatasaray University, 2026-2027.
+
 - [RI203 - Statistical Methods in Social Sciences](https://obakis.github.io/stat4solsci/) (R), Galatasaray University, 2026-2027.
 
 
